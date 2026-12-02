@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="620" fill="#f7f9fb"/>
+  <text x="60" y="60" font-size="30" font-weight="bold" fill="#0b3c49">What an MSCA PF pays at the University of Graz</text>
+  <text x="60" y="90" font-size="16" fill="#456">Call 2026 unit values for Austria — "gross-gross" amounts per month (incl. employer &amp; employee deductions)</text>
+
+  <!-- monthly allowances -->
+  <g font-size="15" fill="#0b3c49">
+    <rect x="60"  y="130" width="430" height="64" rx="10" fill="#e0f5f4" stroke="#00b0aa"/>
+    <text x="80" y="156" font-weight="bold">Living allowance</text>
+    <text x="80" y="178">6,350 × 1.094 (CCC Austria) = €6,946.90</text>
+
+    <rect x="60"  y="210" width="430" height="64" rx="10" fill="#e0f5f4" stroke="#00b0aa"/>
+    <text x="80" y="236" font-weight="bold">Mobility allowance</text>
+    <text x="80" y="258">€710 flat rate</text>
+
+    <rect x="60"  y="290" width="430" height="64" rx="10" fill="#fdf1dc" stroke="#f5a623"/>
+    <text x="80" y="316" font-weight="bold">Family allowance (if eligible)</text>
+    <text x="80" y="338">€660 extra — not in base budget</text>
+
+    <rect x="60"  y="370" width="430" height="64" rx="10" fill="#eef1f4" stroke="#8aa"/>
+    <text x="80" y="396" font-weight="bold">Research, training &amp; networking</text>
+    <text x="80" y="418">€1,000 — to the host for your project</text>
+
+    <rect x="60"  y="450" width="430" height="64" rx="10" fill="#eef1f4" stroke="#8aa"/>
+    <text x="80" y="476" font-weight="bold">Management / indirect costs</text>
+    <text x="80" y="498">€650 — to the host</text>
+  </g>
+
+  <!-- totals -->
+  <g font-size="16" fill="#fff">
+    <rect x="560" y="130" width="580" height="150" rx="12" fill="#00b0aa"/>
+    <text x="585" y="170" font-weight="bold" font-size="20">24-month European Fellowship</text>
+    <text x="585" y="200">+ 6-month non-academic placement in Austria</text>
+    <text x="585" y="245" font-weight="bold" font-size="26">Total: €279,207</text>
+
+    <rect x="560" y="310" width="580" height="150" rx="12" fill="#0b6e6a"/>
+    <text x="585" y="350" font-weight="bold" font-size="20">Same + family allowance</text>
+    <text x="585" y="385">for applicants with eligible family situation</text>
+    <text x="585" y="430" font-weight="bold" font-size="26">Total: €299,007</text>
+  </g>
+
+  <!-- optional extras -->
+  <g font-size="15" fill="#0b3c49">
+    <rect x="560" y="490" width="580" height="100" rx="12" fill="#fff" stroke="#00b0aa" stroke-dasharray="6 4"/>
+    <text x="585" y="520" font-weight="bold">Design in optional extras (extra budget):</text>
+    <text x="585" y="545">• Secondment: up to ½ of duration, any sector, worldwide, splittable</text>
+    <text x="585" y="568">• Non-academic placement: 1–6 months at the end, in Europe</text>
+  </g>
+
+  <text x="60" y="590" font-size="13" fill="#789">Values per FFG MSCA-PF coaching workshop (Call 2026). Year-neutral: unit values change per call — check the current Work Programme.</text>
+</svg>
