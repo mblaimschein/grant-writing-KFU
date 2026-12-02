@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="560" fill="#f7f9fb"/>
+  <text x="60" y="60" font-size="30" font-weight="bold" fill="#0b3c49">Eligibility at a Glance — MSCA Postdoctoral Fellowships</text>
+  <text x="60" y="90" font-size="16" fill="#456">All four conditions must be met (checked at the call deadline)</text>
+
+  <g font-size="15" fill="#0b3c49">
+    <rect x="60" y="130" width="520" height="160" rx="12" fill="#e0f5f4" stroke="#00b0aa"/>
+    <text x="85" y="165" font-weight="bold" font-size="18">1 · Doctoral degree</text>
+    <text x="85" y="195">You hold a PhD at the date of the</text>
+    <text x="85" y="217">call deadline.</text>
+
+    <rect x="620" y="130" width="520" height="160" rx="12" fill="#e0f5f4" stroke="#00b0aa"/>
+    <text x="645" y="165" font-weight="bold" font-size="18">2 · Max. 8 years' research experience</text>
+    <text x="645" y="195">Full-time equivalent (FTE) after your PhD,</text>
+    <text x="645" y="217">measured at the deadline. Exceptions apply</text>
+    <text x="645" y="239">(career breaks, time outside research, …).</text>
+
+    <rect x="60" y="320" width="520" height="160" rx="12" fill="#fdf1dc" stroke="#f5a623"/>
+    <text x="85" y="355" font-weight="bold" font-size="18">3 · Mobility rule</text>
+    <text x="85" y="385">Not more than 12 months' residence / main</text>
+    <text x="85" y="407">activity in AUSTRIA during the 36 months before</text>
+    <text x="85" y="429">the deadline (for GF: country of outgoing host).</text>
+
+    <rect x="620" y="320" width="520" height="160" rx="12" fill="#e0f5f4" stroke="#00b0aa"/>
+    <text x="645" y="355" font-weight="bold" font-size="18">4 · Mentor at Uni Graz</text>
+    <text x="645" y="385">A supervisor at the University of Graz supports</text>
+    <text x="645" y="407">your application. Need a suggestion?</text>
+    <text x="645" y="429">harald.kleinberger-pierer@uni-graz.at</text>
+  </g>
+
+  <rect x="60" y="500" width="1080" height="40" rx="8" fill="#0b3c49"/>
+  <text x="85" y="526" font-size="15" fill="#fff">Unsure about any condition? Ask msca@uni-graz.at BEFORE you start writing.</text>
+</svg>

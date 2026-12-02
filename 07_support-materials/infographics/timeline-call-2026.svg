@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="640" fill="#f7f9fb"/>
+  <text x="60" y="60" font-size="30" font-weight="bold" fill="#0b3c49">MSCA PF Call 2026 — Application Timeline</text>
+  <text x="60" y="90" font-size="16" fill="#456">With the University of Graz as host institution (beneficiary)</text>
+
+  <!-- axis -->
+  <line x1="90" y1="470" x2="1140" y2="470" stroke="#0b3c49" stroke-width="3"/>
+  <text x="70" y="500" font-size="14" fill="#456">Apr</text>
+  <text x="330" y="500" font-size="14" fill="#456">May</text>
+  <text x="560" y="500" font-size="14" fill="#456">Jun</text>
+  <text x="760" y="500" font-size="14" fill="#456">Jul–Aug</text>
+  <text x="1040" y="500" font-size="14" fill="#456">Sep</text>
+
+  <!-- cards: x, title, lines -->
+  <g font-size="14" fill="#0b3c49">
+    <!-- Apr 9 -->
+    <line x1="120" y1="470" x2="120" y2="360" stroke="#00b0aa" stroke-width="2"/>
+    <rect x="60" y="280" width="200" height="80" rx="10" fill="#e0f5f4" stroke="#00b0aa"/>
+    <text x="75" y="305" font-weight="bold">9 April 2026</text>
+    <text x="75" y="325">Call opens</text>
+    <text x="75" y="345">Register + download forms</text>
+
+    <!-- Apr-May -->
+    <line x1="360" y1="470" x2="360" y2="250" stroke="#00b0aa" stroke-width="2"/>
+    <rect x="300" y="170" width="230" height="80" rx="10" fill="#e0f5f4" stroke="#00b0aa"/>
+    <text x="315" y="195" font-weight="bold">April – May</text>
+    <text x="315" y="215">Draft CV + project outline;</text>
+    <text x="315" y="235">start Part A in the portal</text>
+
+    <!-- Jun workshop -->
+    <line x1="590" y1="470" x2="590" y2="360" stroke="#f5a623" stroke-width="2"/>
+    <rect x="530" y="280" width="230" height="80" rx="10" fill="#fdf1dc" stroke="#f5a623"/>
+    <text x="545" y="305" font-weight="bold">16–17 June 2026</text>
+    <text x="545" y="325">Uni Graz MSCA Workshop</text>
+    <text x="545" y="345">travel costs up to €600 back</text>
+
+    <!-- Jul-Aug -->
+    <line x1="800" y1="470" x2="800" y2="250" stroke="#00b0aa" stroke-width="2"/>
+    <rect x="740" y="170" width="250" height="80" rx="10" fill="#e0f5f4" stroke="#00b0aa"/>
+    <text x="755" y="195" font-weight="bold">July – August</text>
+    <text x="755" y="215">Write proposal; free proposal</text>
+    <text x="755" y="235">check (FFG + Uni Graz)</text>
+
+    <!-- End Aug PDMS -->
+    <line x1="880" y1="470" x2="880" y2="360" stroke="#d0021b" stroke-width="2"/>
+    <rect x="700" y="380" width="360" height="80" rx="10" fill="#fbe3e4" stroke="#d0021b"/>
+    <text x="715" y="405" font-weight="bold">End of August 2026 — MANDATORY</text>
+    <text x="715" y="425">Internal Uni Graz registration (PDMS), via mentor</text>
+
+    <!-- Sep 5 -->
+    <line x1="1020" y1="470" x2="1020" y2="250" stroke="#00b0aa" stroke-width="2"/>
+    <rect x="1000" y="170" width="140" height="80" rx="10" fill="#e0f5f4" stroke="#00b0aa"/>
+    <text x="1015" y="195" font-weight="bold">5 Sep 2026</text>
+    <text x="1015" y="215">Test submission</text>
+    <text x="1015" y="235">(last version counts)</text>
+
+    <!-- Deadline -->
+    <line x1="1110" y1="470" x2="1110" y2="360" stroke="#d0021b" stroke-width="3"/>
+    <rect x="960" y="280" width="180" height="80" rx="10" fill="#d0021b"/>
+    <text x="975" y="305" font-weight="bold" fill="#fff">9 Sep 2026, 17:00</text>
+    <text x="975" y="325" fill="#fff">DEADLINE</text>
+    <text x="975" y="345" fill="#fff">Brussels time</text>
+  </g>
+
+  <text x="60" y="580" font-size="15" fill="#456">Submit early and re-submit often — the last submitted version before the deadline is evaluated. Do not touch the system on deadline day.</text>
+  <text x="60" y="610" font-size="13" fill="#789">Year-neutral: replace dates with the current call's dates. Source: Uni Graz Research Management handbook 2026.</text>
+</svg>
